@@ -80,7 +80,7 @@ dependencies {
 
             // ktx
             "androidx.fragment:fragment-ktx:1.5.5",
-            "androidx.activity:activity-ktx:1.6.1",
+            "androidx.activity:activity-ktx:1.13.1",
             "androidx.preference:preference-ktx:1.2.1",
             "androidx.navigation:navigation-ui-ktx:2.9.8",
             "androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1",
